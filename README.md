@@ -1,4 +1,4 @@
-# 🖐️ Hand Gesture Recognition using MediaPipe + TensorFlow
+# 🖐️ Hand Gesture Recognition using Machine Learning
 
 ## 🚀 Project Overview
 This project is a real-time hand gesture recognition system that uses MediaPipe hand landmarks and a TensorFlow neural network to classify gestures using webcam input.
@@ -60,14 +60,14 @@ python train_landmark_model.py
 python predict_landmark.py
 
 
-🎯 Features
+ ## 🎯 Features
 Real-time hand tracking
 Landmark-based gesture recognition (21 keypoints)
 Stable predictions using smoothing
 Works in different lighting conditions
 Fast and lightweight
 
-📌 Future Improvements
+ ## 📌 Future Improvements
 Add more gestures (OK, thumbs up, stop, etc.)
 Improve accuracy with more data
 Deploy as web app (Flask / Streamlit)
@@ -78,6 +78,6 @@ UI dashboard for predictions
 Developed by Leela
 
 
-⭐ Support
+ ## ⭐ Support
 
 If you like this project, give it a ⭐ on GitHub
